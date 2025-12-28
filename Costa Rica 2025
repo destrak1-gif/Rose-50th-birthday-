@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Costa Rica 50th Birthday Celebration</title>
+
+<style>
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    background: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #d4af37, #f5e6b8);
+    color: #2c2c2c;
+    padding: 60px 20px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.6em;
+}
+header p {
+    font-size: 1.1em;
+}
+
+/* SECTIONS */
+section {
+    padding: 45px 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+h2 {
+    color: #bfa23a;
+    border-bottom: 2px solid #e6d8a8;
+    padding-bottom: 8px;
+}
+
+/* CARDS */
+.card {
+    background: #fff;
+    padding: 22px;
+    margin: 25px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* HIGHLIGHT */
+.highlight {
+    background: #fffaf0;
+    border-left: 6px solid #d4af37;
+}
+
+/* COUNTDOWN */
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+.time-box {
+    background: #fff;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    padding: 15px 20px;
+    min-width: 90px;
+}
+.time-box span {
+    font-size: 2em;
+    font-weight: bold;
+    color: #bfa23a;
+}
+.time-box p {
+    margin: 5px 0 0;
+    font-size: 0.9em;
+}
+
+/* LISTS */
+ul {
+    padding-left: 22px;
+}
+
+/* FOOTER */
+footer {
+    background: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌴 Costa Rica 50th Birthday Celebration 🎉</h1>
+    <p>December 30, 2025 – January 4, 2026<br>
+    RIU Palace Costa Rica • Guanacaste</p>
+</header>
+
+<section>
+    <h2>⏳ Countdown to Flight Departure</h2>
+    <div class="card highlight">
+        <p style="text-align:center;"><strong>Flight Departure:</strong> December 30, 2025</p>
+
+        <div class="countdown">
+            <div class="time-box">
+                <span id="days">0</span>
+                <p>Days</p>
+            </div>
+            <div class="time-box">
+                <span id="hours">0</span>
+                <p>Hours</p>
+            </div>
+            <div class="time-box">
+                <span id="minutes">0</span>
+                <p>Minutes</p>
+            </div>
+            <div class="time-box">
+                <span id="seconds">0</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>✈️ Travel Overview</h2>
+    <div class="card">
+        <p><strong>Arrival:</strong> Tuesday, December 30, 2025</p>
+        <p><strong>Departure:</strong> Sunday, January 4, 2026</p>
+        <p><strong>Resort:</strong> RIU Palace Costa Rica (All-Inclusive)</p>
+    </div>
+</section>
+
+<section>
+    <h2>🗓️ Trip Schedule</h2>
+
+    <div class="card highlight">
+        <h3>Wednesday | 12/31/25 – 50th Birthday & New Year’s Eve 🎂🎆</h3>
+        <ul>
+            <li>Poolside birthday celebration</li>
+            <li><strong>Birthday Dinner – 5:00 PM</strong></li>
+            <li><strong>Peninsula CR Steak & Seafood Grill</strong></li>
+            <li><strong>Dress Code: ALL WHITE 🤍</strong></li>
+            <li>NYE Gala, fireworks & dancing</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    🌴 Pura Vida • 50 Years • Costa Rica 2025 🎉
+</footer>
+
+<script>
+const countdownDate = new Date("December 30, 2025 08:00:00").getTime(); // adjust flight time if needed
+
+setInterval(() => {
+    const now = new Date().getTime();
+    const distance = countdownDate - now;
+
+    document.getElementById("days").innerHTML = Math.floor(distance / (1000 * 60 * 60 * 24));
+    document.getElementById("hours").innerHTML = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    document.getElementById("minutes").innerHTML = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    document.getElementById("seconds").innerHTML = Math.floor((distance % (1000 * 60)) / 1000);
+}, 1000);
+</script>
+
+</body>
+</html>
